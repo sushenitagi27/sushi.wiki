@@ -24,3 +24,15 @@
 |18)How will it benefit the farmers?|It will help in plantation process.|Objective|
 |19)How long will it work?|Three hours|Constraint|
 |20)Which time will be this machine will be appropriate to use? | Pre agriculture time|Objevtive|
+
+1.2 Basic Survey and requirements 
+
+| Observation from  Surveys| Requirements |
+|--------------------------|--------------|
+|1. Weight of Machine| It should be easy to carry and transportable| 
+|2. No of operations  |The machine should work fine for at least 8 to 10 attempts| 
+|3. Cost Machine |should be built with minimum budget| 
+|4. No of seeds to be sowed | The machine should sow ten seeds per minute|
+
+ 
+5. Materials to be used Materials used to build, must be non toxic and light weight 
