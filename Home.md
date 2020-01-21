@@ -1,6 +1,6 @@
 
                                             1.Problem Definition
-Need statement: A home food outlet prepares soft drinks and stores them in plastic bottles. Because of increasing demand, the owner wishes to go for automating bottle capping. 
+1.1 Need statement: 
 
 | Questions | Answer | Objective / Function / Constraint | 
 |-----------|--------|-----------------------------------|
@@ -21,5 +21,6 @@ Need statement: A home food outlet prepares soft drinks and stores them in plast
 |15)What type of fertilizer can used?|Solid fertilizer.| Objective|
 |16)Which fertilizers can be used?|Neem coated Urea ,DAP.| Objective|
 |17)What is the minimum speed in which machine travels?|It can have velocity of 5 cm/sec.| Objective|
-
-
+|18)How will it benefit the farmers?|It will help in plantation process.|Objective|
+|19)How long will it work?|Three hours|Constraint|
+|20)Which time will be this machine will be appropriate to use? | Pre agriculture time|Objevtive|
