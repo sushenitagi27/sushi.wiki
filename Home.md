@@ -33,6 +33,18 @@
 |2. No of operations  |The machine should work fine for at least 8 to 10 attempts| 
 |3. Cost Machine |should be built with minimum budget| 
 |4. No of seeds to be sowed | The machine should sow ten seeds per minute|
+| 5. Materials to be used| Materials used to build, must be non toxic and light weight |
 
- 
-5. Materials to be used Materials used to build, must be non toxic and light weight 
+1.4 Identify constraints 
+
+|Sl.No |Constraints| 
+|------|-----------|
+|01| Machine should be less weighted.| 
+|02| Dimensions  30x30x30 cms |
+|03| Machine should fix at least ten caps per minute.| 
+|04| 500gm of seed and fertilizer should be used in one go.| 
+|05| Machine should sow one seed at a time. |
+|06| The machine should work for 3 HRS continuously. |
+|07| Machine should be durable for 8 to 10 uses.| 
+|08| It must be made up of non-toxic material.| 
+|09|Cost of the machine should be within Rs-5000.|  
