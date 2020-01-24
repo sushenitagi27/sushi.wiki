@@ -23,7 +23,7 @@
 |17)What is the minimum speed in which machine travels?|It can have velocity of 5 cm/sec.| Objective|
 |18)How will it benefit the farmers?|It will help in plantation process.|Objective|
 |19)How long will it work?|Three hours|Constraint|
-|20)Which time will be this machine will be appropriate to use? | Pre agriculture time|Objevtive|
+|20)Which time will be this machine appropriate to use? | Pre agriculture time|Objevtive|
 
 1.2 Basic Survey and requirements 
 
@@ -48,12 +48,12 @@
 
 |Sl.No |Constraints| 
 |------|-----------|
-|01| Machine should be less weighted.| 
+|01| Machine should be less weight.| 
 |02| Dimensions  30x30x30 cms |
-|03| Machine should fix at least ten caps per minute.| 
+|03| Machine should fix at least ten seeds per minute.| 
 |04| 500gm of seed and fertilizer should be used in one go.| 
 |05| Machine should sow one seed at a time. |
-|06| The machine should work for 3 HRS continuously. |
+|06| The machine should work for 3 hours continuously. |
 |07| Machine should be durable for 8 to 10 uses.| 
 |08| It must be made up of non-toxic material.| 
 |09|Cost of the machine should be within Rs-5000.|  
@@ -62,8 +62,8 @@
 
 |Sl.No |Functions|
 |------|---------| 
-|01 |sow the seed.| 
-|02 |sowing is done at good depth and firmly to ensure growth.| 
-|03 |indicate that process has been completed to the user.| 
+|01 |Sow the seed.| 
+|02 |Sowing is done at good depth and firmly to ensure growth.| 
+|03 |Indicate that process has been completed to the user.| 
 |04 |Detect the level of soil in the ground.| 
  
